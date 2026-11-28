@@ -1,0 +1,63 @@
+import type { ServicesMessages } from './types';
+
+export const id: ServicesMessages = {
+  categories: {
+    mobility: 'Mobilitas',
+    logistics: 'Logistik',
+    lifestyle: 'Gaya Hidup',
+    marketplace: 'Marketplace',
+    finance: 'Keuangan',
+  },
+  section: {
+    eyebrow: 'Vertikal layanan kami',
+    title: 'Semua yang Anda butuhkan, dalam satu aplikasi',
+    description:
+      'Bepergian, kirim, pindahan, wisata, makan, menginap, belanja, dan bayar. BawaGo menghubungkan kebutuhan dengan sumber daya dalam satu ekosistem tepercaya.',
+    partner: 'Jadi mitra',
+  },
+  tile: {
+    soon: 'Segera',
+    comingSoon: 'Segera hadir',
+    book: (name) => `Pesan ${name}`,
+    open: (name) => `Buka ${name}`,
+  },
+  booking: {
+    form: 'Cari layanan',
+    service: 'Layanan',
+    serviceHeading: 'Pilih layanan',
+    pickup: 'Penjemputan',
+    pickupPlaceholder: 'Kelapa Gading, Jakarta',
+    destination: 'Tujuan',
+    destinationPlaceholder: 'Mau ke mana?',
+    when: 'Waktu',
+    whenHeading: 'Waktu penjemputan',
+    whenOptions: {
+      now: { label: 'Sekarang', description: 'Dapatkan mitra dalam hitungan menit' },
+      later: { label: 'Nanti hari ini', description: 'Pilih waktu sebelum tengah malam' },
+      tomorrow: { label: 'Besok', description: 'Jadwalkan dengan tarif tetap' },
+      weekend: { label: 'Akhir pekan ini', description: 'Cocok untuk perjalanan antarkota' },
+    },
+    search: 'Cari',
+  },
+  detail: {
+    home: 'Beranda',
+    services: 'Layanan',
+    join: 'Gabung BawaGo Sekarang',
+    help: 'Pusat Bantuan',
+    verified: 'Penyedia terverifikasi',
+    kyc: 'Pemeriksaan KYC proporsional',
+    optionsEyebrow: (name) => `Pilihan ${name}`,
+    optionsTitle: (name) => `Pilih layanan ${name} yang sesuai untuk Anda`,
+    learnMore: 'Selengkapnya',
+    howEyebrow: 'Cara kerja',
+    howTitle: 'Mulai dalam tiga langkah mudah',
+    faqTitle: 'Ada pertanyaan? Kami punya jawabannya.',
+    faqDescription: (name) => `Semua yang perlu Anda ketahui tentang ${name}.`,
+    stillQuestions: 'Masih ada pertanyaan?',
+    teamAvailable: (hours) => `Tim kami siap membantu ${hours}.`,
+    hours: 'Senin - Minggu (09:00 - 18:00)',
+    relatedEyebrow: 'Jelajahi lainnya',
+    relatedTitle: 'Lebih banyak dari ekosistem BawaGo',
+    allServices: 'Semua layanan',
+  },
+};

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ff6a13" />
+    <meta
+      name="description"
+      content="BawaGo connects needs with available resources. Rides, parcels, cargo, home food, stays and payments in one platform."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>BawaGo | Turn Every Journey Into an Opportunity</title>
+    <script>
+      (function () {
+        try {
+          var stored = JSON.parse(localStorage.getItem('bawago-theme') || '{}');
+          var mode = (stored.state && stored.state.mode) || 'system';
+          var dark =
+            mode === 'dark' ||
+            (mode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) document.documentElement.classList.add('dark');
+          var locale = JSON.parse(localStorage.getItem('bawago-locale') || '{}');
+          if (locale.state && locale.state.locale)
+            document.documentElement.lang = locale.state.locale;
+        } catch (error) {
+          document.documentElement.classList.remove('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

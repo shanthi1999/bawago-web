@@ -1,0 +1,63 @@
+import type { ServicesMessages } from './types';
+
+export const en: ServicesMessages = {
+  categories: {
+    mobility: 'Mobility',
+    logistics: 'Logistics',
+    lifestyle: 'Lifestyle',
+    marketplace: 'Marketplace',
+    finance: 'Finance',
+  },
+  section: {
+    eyebrow: 'Our service verticals',
+    title: 'Everything you need, one app away',
+    description:
+      'Ride, send, move, travel, eat, stay, shop and pay. BawaGo connects needs with available resources in one trusted ecosystem.',
+    partner: 'Become a partner',
+  },
+  tile: {
+    soon: 'Soon',
+    comingSoon: 'Coming soon',
+    book: (name) => `Book a ${name.toLowerCase()}`,
+    open: (name) => `Open ${name}`,
+  },
+  booking: {
+    form: 'Find a service',
+    service: 'Service',
+    serviceHeading: 'Choose a service',
+    pickup: 'Pickup',
+    pickupPlaceholder: 'Kelapa Gading, Jakarta',
+    destination: 'Destination',
+    destinationPlaceholder: 'Where to?',
+    when: 'When',
+    whenHeading: 'Pickup time',
+    whenOptions: {
+      now: { label: 'Now', description: 'Get matched in minutes' },
+      later: { label: 'Later today', description: 'Pick a time before midnight' },
+      tomorrow: { label: 'Tomorrow', description: 'Schedule ahead with a fixed fare' },
+      weekend: { label: 'This weekend', description: 'Great for intercity trips' },
+    },
+    search: 'Search',
+  },
+  detail: {
+    home: 'Home',
+    services: 'Services',
+    join: 'Join BawaGo Today',
+    help: 'Help Center',
+    verified: 'Verified providers',
+    kyc: 'Proportionate KYC checks',
+    optionsEyebrow: (name) => `${name} options`,
+    optionsTitle: (name) => `Choose the ${name.toLowerCase()} that fits you`,
+    learnMore: 'Learn more',
+    howEyebrow: 'How it works',
+    howTitle: 'Get started in three simple steps',
+    faqTitle: 'Questions? We have answers.',
+    faqDescription: (name) => `Everything you need to know about ${name}.`,
+    stillQuestions: 'Still have questions?',
+    teamAvailable: (hours) => `Our team is available ${hours}.`,
+    hours: 'Monday - Sunday (09:00 - 18:00)',
+    relatedEyebrow: 'Explore more',
+    relatedTitle: 'More from the BawaGo ecosystem',
+    allServices: 'All services',
+  },
+};

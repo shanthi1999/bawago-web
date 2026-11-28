@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --accent-50: 255 246 239;
+    --accent-100: 255 234 216;
+    --accent-200: 255 208 173;
+    --accent-300: 255 174 117;
+    --accent-400: 255 138 61;
+    --accent-500: 255 106 19;
+    --accent-600: 240 80 6;
+    --accent-700: 199 59 8;
+    --accent-800: 158 48 15;
+    --accent-900: 127 42 16;
+    --accent-950: 70 22 8;
+    --brand-50: 238 243 255;
+    --brand-100: 223 232 255;
+    --brand-200: 198 212 255;
+    --brand-300: 162 183 255;
+    --brand-400: 124 143 252;
+    --brand-500: 91 108 246;
+    --brand-600: 69 82 234;
+    --brand-700: 55 64 207;
+    --brand-800: 47 55 167;
+    --brand-900: 44 52 132;
+    --brand-950: 22 15 58;
+    --ink: 16 24 40;
+    --ink-muted: 91 100 116;
+    --ink-subtle: 152 161 176;
+    --canvas: 255 255 255;
+    --surface: 255 255 255;
+    --lavender: 243 244 255;
+    --cream: 255 248 242;
+    --line: 236 238 243;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --brand-50: 24 28 56;
+    --brand-100: 31 37 78;
+    --brand-200: 44 53 118;
+    --brand-300: 92 108 214;
+    --ink: 238 241 247;
+    --ink-muted: 163 172 189;
+    --ink-subtle: 112 122 142;
+    --canvas: 9 12 22;
+    --surface: 18 23 38;
+    --lavender: 14 18 34;
+    --cream: 19 16 26;
+    --line: 38 45 64;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html.theme-transition,
+  html.theme-transition *,
+  html.theme-transition *::before,
+  html.theme-transition *::after {
+    transition:
+      background-color 0.35s ease,
+      border-color 0.35s ease,
+      color 0.35s ease,
+      fill 0.35s ease,
+      box-shadow 0.35s ease !important;
+  }
+
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-[-0.02em];
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    @apply bg-accent-200 text-ink;
+  }
+
+  :focus-visible {
+    @apply outline-none;
+  }
+}
+
+@layer utilities {
+  .arch {
+    border-radius: 999px 999px 1.5rem 1.5rem;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
