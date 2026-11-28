@@ -54,7 +54,7 @@ Every variable is optional. Values are parsed and validated in `src/shared/confi
 | `VITE_DEFAULT_LOCALE`               | `en`                     | `en` or `id`, used when the browser language is unsupported |
 | `VITE_DEFAULT_CURRENCY`             | `IDR`                    | `IDR`, `USD`, `SGD` or `MYR`                                |
 | `VITE_DEFAULT_PALETTE`              | `sunrise`                | Initial brand palette id                                    |
-| `VITE_DEFAULT_COLOR_MODE`           | `system`                 | `light`, `dark` or `system`                                 |
+| `VITE_DEFAULT_COLOR_MODE`           | `dark`                   | `light`, `dark` or `system`                                 |
 | `VITE_FEATURE_WALLET`               | `true`                   | Wallet route and sections                                   |
 | `VITE_FEATURE_CHATBOT`              | `true`                   | Floating support chatbot                                    |
 | `VITE_FEATURE_PROVIDERS`            | `true`                   | Provider recruitment section                                |

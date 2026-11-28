@@ -48,7 +48,7 @@ describe('createEnv', () => {
       defaultLocale: 'en',
       defaultCurrency: 'IDR',
       defaultPalette: 'sunrise',
-      defaultColorMode: 'system',
+      defaultColorMode: 'dark',
       isProd: false,
     });
     expect(result.features).toEqual({

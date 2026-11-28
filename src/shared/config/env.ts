@@ -62,7 +62,7 @@ export const createEnv = (raw: RawEnv) => ({
   defaultLocale: parseEnum(raw.VITE_DEFAULT_LOCALE, SUPPORTED_LOCALES, 'en'),
   defaultCurrency: parseEnum(raw.VITE_DEFAULT_CURRENCY, SUPPORTED_CURRENCIES, 'IDR'),
   defaultPalette: parseString(raw.VITE_DEFAULT_PALETTE, 'sunrise'),
-  defaultColorMode: parseEnum(raw.VITE_DEFAULT_COLOR_MODE, COLOR_MODES, 'system'),
+  defaultColorMode: parseEnum(raw.VITE_DEFAULT_COLOR_MODE, COLOR_MODES, 'dark'),
   features: {
     wallet: parseBoolean(raw.VITE_FEATURE_WALLET, true),
     chatbot: parseBoolean(raw.VITE_FEATURE_CHATBOT, true),
